@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "fm_matchformer_model.pth",
+      "run": "fm_matchformer",
+      "sha256": "add788cc19ef2b7f0f40ff0947139d22a84b039630447bfbbdefc7c8df8a9aed",
+      "mb": 3.7
+    }
+  ]
+}
