@@ -1,0 +1,31 @@
+{
+  "model": "fm_matchformer_s781",
+  "group": "FEAT",
+  "stage": "S-train",
+  "metric": "cells_within_3px",
+  "value": 0.9952111840248108,
+  "baseline": 0.04376717284321785,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.2438
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-30 19:26:49",
+  "extra": {
+    "params": 913457,
+    "data": "KITTI Object images, synthetic homographies",
+    "light_reimplementation": true,
+    "seed": 781,
+    "bs": 8,
+    "simple_reference": 0.04376717284321785,
+    "train_min": 7.9,
+    "peak_vram_gb": 1.68,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 1.677247820397218,
+  "last10_loss": 0.5313264777263006,
+  "steps": 6000,
+  "gpu_h": 0.133,
+  "end": "2026-12-30 19:34:46"
+}
